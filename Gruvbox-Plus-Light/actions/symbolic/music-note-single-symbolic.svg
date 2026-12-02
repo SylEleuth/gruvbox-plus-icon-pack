@@ -1,0 +1,6 @@
+<svg width="16" height="16" version="1.1" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#282828; } .ColorScheme-Highlight { color:#458588; }</style>
+  </defs>
+  <path class="ColorScheme-Text" d="m8 1v8.1758c-0.32092-0.11499-0.6591-0.17443-1-0.17578-1.6569 0-3 1.3431-3 3s1.3431 3 3 3 3-1.3431 3-3v-7h3v-4z" fill="currentColor"/>
+</svg>
