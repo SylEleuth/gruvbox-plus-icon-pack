@@ -113,6 +113,11 @@ You could then just use
 
 to download files added since the latest pull.
 
+There is no icons `cache`, so You have to create it Yourself after each `pull`
+
+``` gtk-update-icon-cache -f -t ~/.local/share/Gruvbox-Plus-Dark ```
+
+``` gtk-update-icon-cache -f -t ~/.local/share/Gruvbox-Plus-Light ```
 
 Color variants
 --------------
