@@ -1,0 +1,22 @@
+<svg width="256" height="256" version="1.1" xmlns="http://www.w3.org/2000/svg">
+  <linearGradient id="b" x1=".5002" x2=".5002" y2="1" gradientTransform="matrix(244,0,0,228,5.981,12)" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#ebdbb2" offset="0"/>
+    <stop stop-color="#d5c4a1" offset="1"/>
+  </linearGradient>
+  <defs>
+    <linearGradient id="linearGradient10" x1="128" x2="128" y1="12" y2="240" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#282828" stop-opacity=".1" offset="0"/>
+      <stop stop-color="#282828" stop-opacity=".05" offset=".1966"/>
+      <stop stop-color="#282828" stop-opacity="0" offset=".50485"/>
+      <stop stop-color="#282828" stop-opacity=".1" offset=".74636"/>
+      <stop stop-color="#282828" stop-opacity=".2" offset="1"/>
+    </linearGradient>
+  </defs>
+  <path d="m165 12c72 0 85 15 85 87v56c0 70-13 85-85 85h-74c-72 0-85-15-85-85v-56c0-72 13-87 85-87z" fill="url(#b)" style="isolation:isolate"/>
+  <path d="m77.921 43.632-36.662 136.82 136.82 36.661 36.661-136.82zm34.062 58.864 44.253 11.858-11.859 44.254-44.253-11.858z" fill="#ebdbb2" opacity=".6" stroke-width=".55331"/>
+  <path d="m91 12c-72 0-85 15-85 87v56c0 70 13 85 85 85h74c72 0 85-15 85-85v-56c0-72-13-87-85-87zm0 5h74c35.653 0 55.307 3.9448 65.895 14.965 10.588 11.02 14.105 31.336 14.105 67.035v56c0 34.69-3.4936 54.457-14.07 65.25-10.577 10.793-30.277 14.75-65.93 14.75h-74c-35.653 0-55.353-3.9574-65.93-14.75-10.577-10.793-14.07-30.56-14.07-65.25v-56c0-35.699 3.5176-56.015 14.105-67.035 10.588-11.02 30.242-14.965 65.895-14.965z" fill="url(#linearGradient10)" style="isolation:isolate"/>
+  <path d="m77.921 38.886-36.662 136.82 136.82 36.661 36.661-136.82zm34.062 58.864 44.253 11.858-11.859 44.254-44.253-11.858z" fill="#076678" stroke-width=".55331"/>
+  <path d="m77.921 38.886-36.663 136.82 1.1866 0.31705 35.476-132.39 135.64 36.344 1.1866-4.4295zm77.127 75.152-10.67 39.824-43.067-11.54-1.1866 4.4276 44.254 11.859 11.857-44.254z" fill="#282828" opacity=".3" stroke-width=".55331"/>
+  <path d="m61.352 100.72-20.093 74.986 38.228 10.243h6.92e-4l36.74-14.905zm136.68 37.184-81.818 33.179 24.306 31.22 37.559 10.064z" fill="#458588" stroke-width=".55331"/>
+  <path d="m116.22 171.08-36.69 14.876 61.039 16.356z" fill="#83a598" stroke-width=".55331"/>
+</svg>
