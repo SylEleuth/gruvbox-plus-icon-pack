@@ -1,0 +1,40 @@
+<svg width="256" height="256" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <linearGradient id="linearGradient10" x1="128" x2="128" y1="12" y2="240" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ebdbb2" stop-opacity=".2" offset="0"/>
+      <stop stop-color="#ebdbb2" stop-opacity=".1" offset=".24921"/>
+      <stop stop-color="#1d2021" stop-opacity=".05" offset=".50485"/>
+      <stop stop-color="#1d2021" stop-opacity=".15" offset=".75285"/>
+      <stop stop-color="#1d2021" stop-opacity=".25" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient15" x1="128" x2="128" y1="12" y2="240" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#458588" offset="0"/>
+      <stop stop-color="#076678" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient14" x1="77.178" x2="116.12" y1="126" y2="126" gradientTransform="translate(1.588 -.00019)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1d2021" stop-opacity="0" offset="0"/>
+      <stop stop-color="#282828" offset=".5"/>
+      <stop stop-color="#282828" stop-opacity="0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient17" x1="6" x2="88.049" y1="126" y2="126" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fb4934" stop-opacity="0" offset="0"/>
+      <stop stop-color="#fb4934" offset="1"/>
+    </linearGradient>
+  </defs>
+  <path d="m165 12c72 0 85 15 85 87v56c0 70-13 85-85 85h-74c-72 0-85-15-85-85v-56c0-72 13-87 85-87z" fill="url(#linearGradient15)" style="isolation:isolate"/>
+  <path d="m173.6 94.715-75.508 75.51 1.5195 69.775h65.389c66.212 0 82.529-12.685 84.725-69.162z" fill="#8ec07c" style="isolation:isolate"/>
+  <path d="m105.15 19.318v76.404c16.766-4.9632 28.507-20.4 28.551-38.156-0.00188-17.792-11.752-33.275-28.551-38.248z" fill="#fabd2f" opacity=".3"/>
+  <path d="m105.15 25.34v64.441c13.501-4.7396 22.816-17.541 22.852-32.182-0.00181-14.671-9.3238-27.511-22.852-32.26zm-38.91 12.008c-4.1727 5.6693-6.6387 12.673-6.6387 20.252 0 7.5792 2.466 14.583 6.6387 20.252v-40.504z" fill="#fabd2f" opacity=".5"/>
+  <path d="m91 12c-72 0-85 15-85 87v56c0 70 13 85 85 85h8.5v-228z" fill="#3c3836" style="isolation:isolate"/>
+  <path d="m105.15 31.461v52.213a28.5 28.5 0 0 0 17.15-26.074 28.5 28.5 0 0 0-17.15-26.139z" fill="#fabd2f" opacity=".7"/>
+  <path d="m105.15 37.826v39.549a22.8 22.8 0 0 0 11.451-19.775 22.8 22.8 0 0 0-11.451-19.773zm-26.369 2.6211a22.8 22.8 0 0 0-7.7793 17.152 22.8 22.8 0 0 0 7.7793 17.152v-34.305z" fill="#fabd2f" stroke-width="5.7"/>
+  <path d="m105.15 44.809v25.582a17.1 17.1 0 0 0 5.752-12.791 17.1 17.1 0 0 0-5.752-12.791z" fill="#ebdbb2" opacity=".6" stroke-width="5.7"/>
+  <path d="m93.8 29.1c-15.74 0-28.5 12.76-28.5 28.5s12.76 28.5 28.5 28.5z" fill="#232629" stop-color="#000000"/>
+  <path d="m88.049 23.887c-16.105 2.7515-28.449 16.851-28.449 33.713 0 16.862 12.344 30.963 28.449 33.715v-11.723c-9.8276-2.5386-17.049-11.334-17.049-21.992 0-10.658 7.2213-19.454 17.049-21.992v-11.721zm-17.049 99.328-63.572 63.572c0.6037 5.303 1.4251 10.109 2.5137 14.457l61.059-61.061 17.049 17.049v-16.969l-17.049-17.049zm17.049 57.051-52.633 52.635c3.8583 1.6075 8.1944 2.8947 13.064 3.9062l39.568-39.568v-16.973z" fill="#83a598" style="isolation:isolate"/>
+  <path d="m173.6 94.715-68.451 68.451v16.973l68.451-68.453 74.986 74.986c0.5486-4.8511 0.91644-10.118 1.1387-15.834l-76.125-76.123z" fill="#ebdbb2" opacity=".5" style="isolation:isolate"/>
+  <path d="m92.588 12c-4.8726 0-9.4758 0.06833-13.822 0.21875v227.56c4.3464 0.1498 8.9496 0.21875 13.822 0.21875h25.121v-228z" fill="url(#linearGradient14)" style="isolation:isolate"/>
+  <path d="m90.95 12c-0.9776 0-1.9444 0.0022-2.9004 0.0078v227.98c0.95596 6e-3 1.9228 8e-3 2.9004 8e-3h14.199v-228z" fill="#cc241d" style="isolation:isolate"/>
+  <rect transform="matrix(5.7 0 0 5.7 -8.8003 -10.8)" x="18" y="4" width="1" height="40" fill="#ebdbb2"/>
+  <path d="m88.049 12.008c-69.406 0.41667-82.049 15.987-82.049 86.992v56c0 69.033 12.643 84.576 82.049 84.992z" fill="url(#linearGradient17)" opacity=".4" style="isolation:isolate"/>
+  <path d="m91 12c-72 0-85 15-85 87v56c0 70 13 85 85 85h74c72 0 85-15 85-85v-56c0-72-13-87-85-87zm0 5h74c35.653 0 55.307 3.9448 65.895 14.965 10.588 11.02 14.105 31.336 14.105 67.035v56c0 34.69-3.4936 54.457-14.07 65.25-10.577 10.793-30.277 14.75-65.93 14.75h-74c-35.653 0-55.353-3.9574-65.93-14.75-10.577-10.793-14.07-30.56-14.07-65.25v-56c0-35.699 3.5176-56.015 14.105-67.035 10.588-11.02 30.242-14.965 65.895-14.965z" fill="url(#linearGradient10)" style="isolation:isolate"/>
+</svg>
