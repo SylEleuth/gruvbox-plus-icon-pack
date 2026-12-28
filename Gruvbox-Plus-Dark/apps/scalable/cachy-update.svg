@@ -24,8 +24,8 @@
     <linearGradient id="linearGradient18632" x1="1148.3" x2="1145.4" y1="1585.5" y2="1630" gradientTransform="matrix(.43026 0 0 .43026 -318.47 -583.32)" gradientUnits="userSpaceOnUse" xlink:href="#linearGradient9"/>
     <linearGradient id="linearGradient18659" x1="1148.3" x2="1145.4" y1="1585.5" y2="1630" gradientTransform="matrix(.22155 0 0 .22155 -63.332 -291.06)" gradientUnits="userSpaceOnUse" xlink:href="#linearGradient9"/>
     <linearGradient id="b-9-6-5" x1=".6312" x2=".6312" y1=".4998" y2=".9998" gradientTransform="matrix(244,0,0,228,5.995,12)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#fe8019" offset="0"/>
-      <stop stop-color="#d65d0e" offset="1"/>
+      <stop stop-color="#458588" offset="0"/>
+      <stop stop-color="#8ec07c" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient10-8" x1="128" x2="128" y1="12" y2="240" gradientUnits="userSpaceOnUse">
       <stop stop-color="#ebdbb2" stop-opacity=".15" offset="0"/>
